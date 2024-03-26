@@ -127,12 +127,7 @@ sudo ~/wire-pod/setup.sh daemon-enable
 sudo systemctl start wire-pod
 ```
 
-8. If you have an **OSKR or dev bot**, you can set them up with wire-pod via the web configuration interface. In the "Bot Setup" section, look for "Set up OSKR/dev bot", enter the bot's IP address, upload the key, then press set up.
-    -  Vector will end up a the blinking V on screen. This is normal. User data was NOT cleared, your bot was just returned to the onboarding status.
-    -  AFTER YOU HAVE DONE THIS, use [vector-wirepod-setup](https://wpsetup.keriganc.com/) to finish setting up the bot.
-      -  Note that this site serves multiple purposes. If a bot is in recovery mode, the site will apply an OTA. If the bot has firmware already downloaded, it will enter a different mode and authenticate the bot instead.
-
-9. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod)., near the bottom of this page.
+8. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod)., near the bottom of this page.
 
 ## Guide 3: Windows 10/11
 
