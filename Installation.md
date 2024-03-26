@@ -50,7 +50,27 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
 
 - wire-pod supports most Linux distributions, macOS, Windows 10/11, and Android. Follow one of the following guides, then continue on to  ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod).
 
-## Guide 1: Linux (and macOS, if you want to build from scratch)
+## Guide 1: Debian/Ubuntu
+
+1. Make sure no other wire-pod instances are running on the network.
+2. Head to [the latest WirePod releases page](https://github.com/kercre123/WirePod/releases/latest) (different from wire-pod).
+3. Download "wirepod_\<arch\>-#.#.#.deb" (#.#.# corresponds to the latest release version) from that releases page.
+  - If you don't know your device's architecture (arch), open a Terminal and run `uname -m`.
+    - If it shows `x86_64`, use amd64.
+    - If it shows `armv7l`, use armhf.
+    - If it shows `aarch64` or `arm64`, I would still use armhf. Use arm64 if you know for a fact you have a 64-bit OS. armhf works on both 32-bit and 64-bit ARM SBCs (usually).
+4. Open a terminal and run the following commands (replace \<arch\> with the architecture of your device, #.#.# with the current version):
+
+```
+cd Downloads
+sudo apt update
+sudo apt install -y ./wirepod_<arch>-#.#.#.deb
+```
+
+5. The terminal should show a message saying "WirePod configuration page: <ip:port>". Open that link in a browser and follow the instructions.
+6. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod).
+
+## Guide 2: Other Linux (or macOS if you want to build it yourself)
 
 -  If you are on macOS and want an easier experience, scroll down to Guide 3.
 
@@ -112,7 +132,7 @@ sudo systemctl start wire-pod
 
 9. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod)., near the bottom of this page.
 
-## Guide 2: Windows 10/11
+## Guide 3: Windows 10/11
 
 - I have created an installer executable for wire-pod.
 
@@ -127,7 +147,7 @@ sudo systemctl start wire-pod
 7. Open wire-pod if it isn't open already. On the message pop-up, click "Open browser" and finish setting wire-pod up.
 8. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod)..
 
-## Guide 3: macOS 11 and above
+## Guide 4: macOS 11 and above
 
 1. Make sure no other wire-pod instances are running on the network.
 2. Make sure no other devices on the network are called `escapepod`.
@@ -138,9 +158,9 @@ sudo systemctl start wire-pod
 7. You will get a popup saying the developer is unidentified. Go to Settings/System Preferences -> Security then click Run Anyway.
 8. Follow the prompts from WirePod.
 9. Click "Open browser" and finish setting wire-pod up.
-10. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod)..
+10. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod).
 
-## Guide 4: Android 4.4 and above
+## Guide 5: Android 4.4 and above
 
 - This is still in an early proof-of-concept stage. Though, it is fully featured.
 - Make sure you are using Google Chrome for all of the links.
