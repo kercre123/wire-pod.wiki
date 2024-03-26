@@ -52,6 +52,8 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
 
 ## Guide 1: Debian/Ubuntu
 
+- Should be compatible with pretty much any OS you throw it at. Tested on Ubuntu 16.04 and Ubuntu 22.04.
+
 1. Make sure no other wire-pod instances are running on the network.
 2. Head to [the latest WirePod releases page](https://github.com/kercre123/WirePod/releases/latest) (different from wire-pod).
 3. Download "wirepod_\<arch\>-#.#.#.deb" (#.#.# corresponds to the latest release version) from that releases page.
