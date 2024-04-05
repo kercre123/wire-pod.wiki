@@ -40,6 +40,10 @@ func Action(transcribedText, botSerial, guid, target string) (string, string) {
 
 - You must compile this with `sudo /usr/local/go/bin/go build -buildmode=plugin -o ~/wire-pod/chipper/plugins/example.so example.go`, on the same machine WirePod is running on. To get WirePod to load the plugin, you must restart wire-pod (`sudo systemctl restart wire-pod`). To reduce the filesize of the plugin, you can add `-ldflags "-w -s"`.
 
+# Using Python SDK library to expand bot functionality
+
+As an alternative, you can also you [Python SDK](https://github.com/kercre123/wirepod-vector-python-sdk)
+
 # Setup WirePod with OpenAI's Whisper
 
 - This should only be done on modern and powerful hardware on Linux or macOS. Ubuntu (20.04/22.04) is recommended.
