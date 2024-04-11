@@ -61,6 +61,7 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
     - If it shows `x86_64`, use amd64.
     - If it shows `armv7l`, use armhf.
     - If it shows `aarch64` or `arm64`, I would still use armhf. Use arm64 if you know for a fact you have a 64-bit OS. armhf works on both 32-bit and 64-bit ARM SBCs (usually).
+       - **arm64 is required if you want to use the Raspberry Pi 5. The armhf version segfaults.**
 4. Open a terminal and run the following commands (replace \<arch\> with the architecture of your device, #.#.# with the current version):
 
 ```
