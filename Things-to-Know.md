@@ -65,7 +65,19 @@ Download WirePod-#.#.#.apk from the [latest release of WirePod](https://github.c
 
 You may need to do this if you are running into issues with a wire-pod update or if a bot keeps deauthenticating.
 
-## Linux
+This is also the only way to switch between an Escape Pod config and IP Address config.
+
+## Linux (Debian/Ubuntu) (installed from .deb)
+
+```
+sudo systemctl stop wire-pod
+sudo rm -rf /etc/wire-pod/wire-pod
+sudo systemctl start wire-pod
+wire-pod -justip
+# this will give you the configuration page, without needing to see logs
+```
+
+## Linux (non-Debian/non-Ubuntu) (installed from source)
 
 ```
 sudo systemctl stop wire-pod
