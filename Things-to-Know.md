@@ -33,7 +33,7 @@ sudo ./setup.sh daemon-disable
 
 **If you built from source (not installed from a .deb), follow the "Linux (non-Debian/non-Ubuntu)" steps instead.**
 
-Download wirepod_<arch>_v#.#.#.deb for your system from the [latest release of WirePod](https://github.com/kercre123/WirePod/releases/latest) and install it with `sudo apt install ./Downloads/wirepod_<arch>_v#.#.#.deb`. wire-pod will restart to the updated version automatically.
+Download wirepod_[arch]_v#.#.#.deb for your system from the [latest release of WirePod](https://github.com/kercre123/WirePod/releases/latest) and install it with `sudo apt install ./Downloads/wirepod_[arch]_v#.#.#.deb`. wire-pod will restart to the updated version automatically.
 
 ## Linux (non-Debian/non-Ubuntu)
 
