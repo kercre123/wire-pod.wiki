@@ -44,6 +44,8 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
     6.  Move the wheel until the cursor is on "CONFIRM"
     7.  Lift the lift up then down again
 
+5. Now move on to installing wire-pod.
+
 ***
 
 # Installing wire-pod
@@ -185,15 +187,17 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 
 ## Authenticate a **production** bot
 
-1. Refresh the [vector-wirepod-setup](https://wpsetup.keriganc.com/) page and follow the instructions
-    -   Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If not, it will attempt to authenticate the bot.
+1. Head to the WirePod interface and click "Bot Setup". Follow the instructions in the "Authenticate" section.
+    - One of two things may happen. It might give you a link to go to. If it does, go to that and follow the directions on that site.
+         - Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If not, it will attempt to authenticate the bot.
+    - Some builds of WirePod will give you the option to use WirePod's inbuilt BLE rather than an external web page. If this is the case, the interface will not show another web page to go to. It will just have instructions to follow and a "Scan" button. If this is the case, just follow the directions.
 
-2. You should end up at a screen with an "ACTIVATE" button. Click on it.
+2. You should end up at a screen with an "ACTIVATE" or "AUTHENTICATE" button. Click on it.
     -   If it shows an error, wait around 20 seconds and try again. It may take a few tries.
 
-3. Enter the desired settings (can be changed later) then click "SAVE SETTINGS".
+3. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS". If you are using the inbuilt BLE, choose an onboarding option.
 
-4. Once setup shows "Vector setup is complete!", you are done! Your bot should now be fully authenticated and set up!
+4. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
 
 -  If you are having issues, check the [Troubleshooting](../Troubleshooting) page
 
@@ -206,13 +210,17 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 3. In the second section, "Set up OSKR/dev bot", follow the instructions.
     -   You may need to run this twice if it ever shows "not running (error: <error>)". It's success will be made clear.
 
-4. Head to [keriganc.com/vector-epod-setup](https://keriganc.com/vector-epod-setup) page and follow the instructions.
-    -   Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If firmware has already been downloaded, it will attempt to authenticate the bot.
+4. Head to the WirePod interface and click "Bot Setup". Follow the instructions in the "Authenticate" section.
+    - One of two things may happen. It might give you a link to go to. If it does, go to that and follow the directions on that site.
+         - Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If not, it will attempt to authenticate the bot.
+    - Some builds of WirePod will give you the option to use WirePod's inbuilt BLE rather than an external web page. If this is the case, the interface will not show another web page to go to. It will just have instructions to follow and a "Scan" button. If this is the case, just follow the directions.
+
+5. You should end up at a screen with an "ACTIVATE" or "AUTHENTICATE" button. Click on it.
     -   If it shows an error, wait around 20 seconds and try again. It may take a few tries.
 
-5. Enter the desired settings (can be changed later) then click "SAVE SETTINGS".
+6. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS". If you are using the inbuilt BLE, choose an onboarding option.
 
-6. Once setup shows "Vector setup is complete!", you are done! Your bot should now be fully authenticated and set up!
+7. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
 
 # Modifying bot settings
 
