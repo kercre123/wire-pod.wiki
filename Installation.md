@@ -199,7 +199,7 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 
 4. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
 
--  If you are having issues, check the [Troubleshooting](../Troubleshooting) page
+-  If you are having issues, check the [Troubleshooting](../wiki/Troubleshooting/) page
 
 ## Authenticate an **unlocked** bot
 
