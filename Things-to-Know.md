@@ -121,6 +121,8 @@ There are a few environment variables you can use to modify wire-pod behavior. P
 
 `WEBSERVER_PORT` (int, default: 8080) - sets the web interface port.
 
+**In the Debian/Ubuntu .deb prebuilt versions, there is a /etc/wire-pod/config.ini file which includes options like these.**
+
 
 ***
 
