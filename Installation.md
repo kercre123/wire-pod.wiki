@@ -90,6 +90,8 @@ sudo apt install -y ./wirepod_<arch>-#.#.#.deb
 cd ~
 git clone https://github.com/kercre123/wire-pod --depth=1
 ```
+> [!WARNING]
+> Do **NOT** use SSH, use HTTPS, or you won't be able to update the installation later.
 
 4. Run setup.sh.
 
