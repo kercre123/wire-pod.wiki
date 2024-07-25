@@ -64,7 +64,7 @@ A fork of the anki_vector Python SDK (modified to work with wire-pod and the lat
 ```
 cd ~/wire-pod/whisper.cpp
 sudo make clean
-sudo PATH=$PATH:/usr/local/cuda/bin WHISPER_CUBLAS=1 make libwhisper.so
+sudo PATH=$PATH:/usr/local/cuda/bin GGML_CUDA=1 make libwhisper.so
 ```
 
 6. If you set wire-pod up as a daemon to run in the background, you will have to run this again to rebuild wire-pod:
