@@ -1,4 +1,4 @@
-This page contains the features I am currently working on or am thinking about adding. This includes little enhancements as well. There is also a section which contains features which cannot/will not be added due to limitations of the robot firmware or because they are out of wire-pod's scope.
+This page contains the features I am currently working on or thinking about adding. This includes little enhancements as well. There is also a section which contains features which cannot/will not be added due to limitations of the robot firmware or because they are out of wire-pod's scope.
 
 # Planned Features
 
