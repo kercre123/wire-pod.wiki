@@ -23,13 +23,14 @@ Welcome to the wire-pod wiki!
 
 - Every voice command is implemented
 - Weather commands are easy to setup via [weatherapi.com](https://weatherapi.com) or [openweathermap.org](https://openweathermap.org)
-- Knowledge-graph ("I have a question") commands are easy to setup via [Houndify](https://www.soundhound.com/) or [OpenAI](https://openai.com/)
+- Knowledge-graph ("I have a question") commands are easy to setup via [Houndify](https://www.soundhound.com/), [OpenAI](https://openai.com/), [Together](https://together.ai), or [Ollama](https://ollama.com)
+- Intent-graph is available when using OpenAI or Together as the knowledge-graph provider. This means you can configure wire-pod to send transcribed text to an LLM directly (if it doesn't match a command) rather than need you to go through "I have a question" first
+- Custom commands
 - Token and jdocs handlers, so a robot can be "signed in" to it
 - A robot can sign in to wire-pod without ever touching a DDL server
-- A robot can also sign in to wire-pod without needing to clear user data (if the DDL servers are up)
-- There is a Vector mobile app replacement hosted at port 8080 (by default) which allows you to configure bot settings and to access robot interfaces. This interface also allows you to create custom intents.
-- When a bot is authenticated, the bot is added (or modified if already there) to `sdk_config.ini`, which allows the Python SDK to continue to work.
-- A multiplexer which allows the HTTPS connection check to work, so the CCIS screen will show "NETWORK: AVAILABLE".
+- A robot can also sign in to wire-pod without needing to clear user data
+- There is a Vector mobile app replacement hosted at port 8080 (by default) which allows you to change bot settings and the wire-pod configuration
+- When a bot is authenticated, the bot is added (or modified if already there) to `sdk_config.ini`, which allows the Python SDK to continue to work
 
 ***
 
