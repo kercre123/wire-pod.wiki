@@ -140,4 +140,4 @@ To get to it, open a browser and go to `http://serverip:8080`, replacing serveri
 	- You can configure any setting the app can and more.
 	- There is a control page which allows you to assume behavior control of the robot and use your keyboard to control. You can also get a camera stream and make the robot say stuff.
 - Custom intents
-	- See [Custom Intents](/Custom-Intents)
+	- See [Custom Intents](./Custom-Intents)
