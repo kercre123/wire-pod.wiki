@@ -182,6 +182,34 @@ sudo systemctl start wire-pod
 11. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod).
 
 ## Guide 6: Docker compose
+This requires the host to posess either the hostname of escapepod.local or have an mDNS configuration for it
+
+On a Debian based system you can setup an mDNS alias as follows:
+
+1. install `avahi-utils`
+```
+sudo apt install avahi-utils
+```
+2. create a systemd service config
+```
+# /etc/systemd/system/avahi-alias@.service
+[Unit]
+Description=Publish %I as alias for %H.local via mdns
+
+[Service]
+Type=simple
+ExecStart=/bin/bash -c "/usr/bin/avahi-publish -a -R %I $(avahi-resolve -4 -n %H.local | cut -f 2)"
+
+[Install]
+WantedBy=multi-user.target
+```
+3. Start the service and enable it's persistence
+```
+sudo systemctl enable --now avahi-alias@escapepod.local.service
+```
+
+Now you can proceed with the docker portion.
+
 1. On the device you would like to install wire-pod on, make sure you have docker installed. This can be done with the command sudo apt install docker-ce for linux.
 2. Verify if the docker engine is working with the command sudo service docker status
 3. Run this command to create and download the wire-pod application
