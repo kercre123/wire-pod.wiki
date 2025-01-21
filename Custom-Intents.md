@@ -14,10 +14,10 @@ Utterances don't have to be an exact match to what the user says. wire-pod check
 
 ### Simple intent definition
 - "I just want to make an intent be understood by another set of utterances."
-  - <a href="https://github.com/kercre123/wire-pod/blob/main/images/custom-intent-1.png"><img src="https://github.com/kercre123/wire-pod/blob/main/images/custom-intent-1.png" width="500"></a>
-
+  - ![custom-intent-1](./images/custom-intent-1.png)
 - "I want my Vector to tell me the date when asked."
-  - <a href="https://github.com/kercre123/wire-pod/blob/main/images/custom-intent-2.png"><img src="https://github.com/kercre123/wire-pod/blob/main/images/custom-intent-2.png" width="500"></a>
+  - ![custom-intent-2](./images/custom-intent-2.png)
+
 ## Lua documentation
 
 wire-pod uses [gopher-lua](https://github.com/yuin/gopher-lua) with extra [libraries](https://github.com/vadv/gopher-lua-libs) which give you more freedom.
