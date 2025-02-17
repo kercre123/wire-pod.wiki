@@ -16,7 +16,7 @@ Utterances don't have to be an exact match to what the user says. wire-pod check
 - "I just want to make an intent be understood by another set of utterances."
   - ![custom-intent-1](https://raw.githubusercontent.com/kercre123/wire-pod/main/images/custom-intent-1.png)
 - "I want my Vector to tell me the date when asked."
-  - ![custom-intent-2](https://raw.githubusercontent.com/kercre123/wire-pod/main/images/custom-intent-1.png)
+  - ![custom-intent-2](https://raw.githubusercontent.com/kercre123/wire-pod/main/images/custom-intent-2.png)
 
 ## Lua documentation
 
