@@ -77,7 +77,7 @@ sudo apt install -y ./wirepod_<arch>-#.#.#.deb
 
 ## Guide 2: Other Linux (or macOS if you want to build it yourself)
 
--  If you are on macOS and want an easier experience, scroll down to Guide 3.
+-  If you are on macOS and want an easier experience, scroll down to Guide 4.
 
 1. On the device you would like to install wire-pod on, open a Terminal application
 
