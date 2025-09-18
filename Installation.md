@@ -22,7 +22,7 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
     -   It does NOT matter what firmware version you start on. v1.8, v1.6, v2.0, etc. This is able to put any bot on the software version it needs to be on.
     -   Applies a special firmware compiled by DDL which allows functionality with escape pod
         -   The use of this OTA does not require paying for escape pod
-        -   You can tell if this software is applied by not by going to the CCIS page and looking at the firmware string. It should have `ep` at the end of it.
+        -   You can tell if this software is applied or not by going to the CCIS page and looking at the firmware string. It should have `ep` at the end of it.
         -   Just running v2.0.* on your bot is NOT enough. ***You need this special ep firmware***.
 
 1. Put Vector into recovery mode. This can be done by setting him on the charger and holding his button for ~15 seconds. He will turn off. Keep holding until the lights come back on.
