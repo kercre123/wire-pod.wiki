@@ -34,6 +34,12 @@ sudo hostnamectl set-hostname escapepod
 sudo systemctl restart avahi-daemon
 ```
 
+### Bluetooth is not able to be connected with unknown error
+
+1. Use other devices
+2. Use Incognito mode
+3. Vector should be on pair key screen. On recovery mode, double click Victor's button. Showing ###### is okay. When start connecting, code will shown.
+
 ## Open an issue
 
 -   If you have an issue apart from these, feel free to open an issue. Note that I do not follow Discussions.
