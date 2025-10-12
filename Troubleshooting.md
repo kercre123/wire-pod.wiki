@@ -34,7 +34,7 @@ sudo hostnamectl set-hostname escapepod
 sudo systemctl restart avahi-daemon
 ```
 
-### Bluetooth is not able to be connected with unknown error
+## Bluetooth is not able to be connected with unknown error
 
 1. Use other devices
 2. Use Incognito mode
