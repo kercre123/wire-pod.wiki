@@ -71,6 +71,11 @@ cd Downloads
 sudo apt update
 sudo apt install -y ./wirepod_<arch>-#.#.#.deb
 ```
+If it can't find "ld"
+
+```
+sudo apt install lld
+```
 
 5. The terminal should show a message saying "WirePod configuration page: <ip:port>". Open that link in a browser and follow the instructions.
 6. Continue on to ["Authenticate the bot with wire-pod"](#Authenticate-the-bot-with-wire-pod).
