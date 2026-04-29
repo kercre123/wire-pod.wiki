@@ -203,7 +203,7 @@ Description=Publish %I as alias for %H.local via mdns
 
 [Service]
 Type=simple
-ExecStart=/bin/bash -c "/usr/bin/avahi-publish -a -R %I $(avahi-resolve -4 -n %H.local | cut -f 2)"
+ExecStart=/bin/bash -c '/usr/bin/avahi-publish -a -R %I $(hostname -I | awk "{print \$1}")'
 
 [Install]
 WantedBy=multi-user.target
