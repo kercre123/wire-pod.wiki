@@ -28,7 +28,7 @@ This is a guide for fully installing wire-pod. Please read every step fully befo
 1. Put Vector into recovery mode. This can be done by setting him on the charger and holding his button for ~15 seconds. He will turn off. Keep holding until the lights come back on.
     - This is NOT the same as clearing user data. This step will not clear user data.
 
-2. Once he has reached the ***anki.com/v or ddl.io/v screen***, open Chrome (some other Chromium-based browsers work too) on a device with Bluetooth support and go to [https://wpsetup.keriganc.com/](https://wpsetup.keriganc.com/).
+2. Once he has reached the ***anki.com/v or ddl.io/v screen***, open Chrome (some other Chromium-based browsers work too) on a device with Bluetooth support and go to [https://wp.pvic.xyz/](https://wp.pvic.xyz).
     - If you see an error about Chrome, even though you are running Chrome, enter `chrome://flags` in your URL bar, enable "Enable experimental web platform features", relaunch Chrome, then try again.
     - On many Linux distributions, you may need to open the system's Bluetooth settings menu and have it discovering in the background as you try pairing with vector-wirepod-setup.
         -   BLE support is much more stable in the very modern distros, like Debian bookworm, so you don't need to do this on some
@@ -232,15 +232,16 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 
 ## Authenticate a **production** bot
 
-1. Head to the WirePod interface and click "Bot Setup". Follow the instructions in the "Authenticate" section.
-    - One of two things may happen. It might give you a link to go to. If it does, go to that and follow the directions on that site.
-         - Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If not, it will attempt to authenticate the bot.
-    - Some builds of WirePod will give you the option to use WirePod's inbuilt BLE rather than an external web page. If this is the case, the interface will not show another web page to go to. It will just have instructions to follow and a "Scan" button. If this is the case, just follow the directions.
+2. Head to the WirePod interface and click "Bot Setup".
+    - One of two things may happen:
+        - **1. Two sections show up. One has a link, the other says "Configure a dev/unlocked robot":**
+           - Just click on the link in the "Authenticate" section, then follow the instructions on that page.
+        - **2. There is just one "Authenticate" section:** This means wire-pod detected a Bluetooth adapter and is able to use it directly, without the need for an external page. Just follow the instructions. It will automatically run all the necessary stages of setup. If you have issues with it, click "Legacy setup".
 
 2. You should end up at a screen with an "ACTIVATE" or "AUTHENTICATE" button. Click on it.
     -   If it shows an error, wait around 20 seconds and try again. It may take a few tries.
 
-3. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS". If you are using the inbuilt BLE, choose an onboarding option.
+3. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS".
 
 4. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
 
@@ -248,24 +249,23 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 
 ## Authenticate an **unlocked** bot
 
+- The bot should already be running a dev firmware like WireOS.
+
 1. Head to the wire-pod web interface. This is the same as the configuration page mentioned in the previous section.
 
-2. Click on "Bot Setup"
+2. Head to the WirePod interface and click "Bot Setup".
+    - One of two things may happen:
+        - **1. Two sections show up. One has a link, the other says "Configure a dev/unlocked robot":**
+           - In the second section, "Set up OSKR/dev bot", follow the instructions. After doing that, click the link in the top section, and follow the instructions.
+        - **2. There is just one "Authenticate" section:** This means wire-pod detected a Bluetooth adapter and is able to use it directly, without the need for an external page. Just follow the instructions. It will automatically run all the necessary stages of setup. If you have issues with it, click "Legacy setup".
+     
 
-3. In the second section, "Set up OSKR/dev bot", follow the instructions.
-    -   You may need to run this twice if it ever shows "not running (error: <error>)". It's success will be made clear.
-
-4. Head to the WirePod interface and click "Bot Setup". Follow the instructions in the "Authenticate" section.
-    - One of two things may happen. It might give you a link to go to. If it does, go to that and follow the directions on that site.
-         - Note that the vector-wirepod-setup page is a page which does not just serve one purpose. If the bot is in recovery mode, it puts firmware on the bot. If not, it will attempt to authenticate the bot.
-    - Some builds of WirePod will give you the option to use WirePod's inbuilt BLE rather than an external web page. If this is the case, the interface will not show another web page to go to. It will just have instructions to follow and a "Scan" button. If this is the case, just follow the directions.
-
-5. You should end up at a screen with an "ACTIVATE" or "AUTHENTICATE" button. Click on it.
+3. You should end up at a screen with an "ACTIVATE" or "AUTHENTICATE" button. Click on it.
     -   If it shows an error, wait around 20 seconds and try again. It may take a few tries.
 
-6. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS". If you are using the inbuilt BLE, choose an onboarding option.
+4. If you are using the external web page, enter the desired settings (can be changed later) then click "SAVE SETTINGS".
 
-7. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
+5. Once setup shows "Vector setup is complete!" or something along those lines, you are done! Your bot should now be fully authenticated and set up!
 
 # Modifying bot settings
 
