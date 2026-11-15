@@ -232,7 +232,7 @@ This is a required step which allows the "Bot Settings" portion in the web app t
 
 ## Authenticate a **production** bot
 
-2. Head to the WirePod interface and click "Bot Setup".
+1. Head to the WirePod interface and click "Bot Setup".
     - One of two things may happen:
         - **1. Two sections show up. One has a link, the other says "Configure a dev/unlocked robot":**
            - Just click on the link in the "Authenticate" section, then follow the instructions on that page.
