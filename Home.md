@@ -43,6 +43,13 @@ Welcome to the wire-pod wiki!
 
 ***
 
+# LLMs
+
+Due to this being a learning experience for me, LLMs were not used in the creation of wire-pod. 
+Though, if you follow the PR guidelines in README.md, I'll probably accept your PR, even if it was written by one.
+
+***
+
 # Compatibility
 
 ## OS support
